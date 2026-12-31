@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Sana</string>
+    <style name="SanaTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0C0E10</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:colorAccent">#FFCA6B</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>
